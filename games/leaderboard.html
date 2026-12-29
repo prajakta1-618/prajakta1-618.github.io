@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Daily scorecard · Leaderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main class="page wide">
+    <div class="board-head">
+      <h1 class="masthead small">Leaderboard</h1>
+      <div class="views" role="radiogroup" aria-label="What to show" id="views"></div>
+    </div>
+    <p class="hint" id="explain"></p>
+    <div class="card-wrap"><table class="scorecard" id="board"></table></div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="js/leaderboard.js"></script>
+</body>
+</html>

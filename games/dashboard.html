@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Daily scorecard · My games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main class="page">
+    <section class="paste">
+      <h1 class="masthead small">Log a result</h1>
+      <p class="hint">Finish a puzzle, tap its Share button, and paste the text here. The game is detected for you.</p>
+      <textarea id="share" rows="6" spellcheck="false" aria-label="Pasted share text"
+        placeholder="#Tradle #1758 6/6&#10;🟨⬜⬜⬜⬜&#10;🟩🟩🟩🟩🟩"></textarea>
+      <div class="paste-actions">
+        <button id="log" class="primary">Log score</button>
+        <p id="msg" class="msg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <section id="games" class="games" aria-label="Games"></section>
+  </main>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

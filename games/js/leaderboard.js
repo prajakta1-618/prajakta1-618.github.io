@@ -9,7 +9,7 @@ const { user, name } = await requireMember();
 document.getElementById('nav').replaceWith(nav('leaderboard.html', name));
 
 const EXPLAIN = {
-  latest: 'Each game\u2019s newest puzzle that anyone has logged. Circled = best result.',
+  latest: 'Each game\u2019s newest puzzle that anyone has logged.',
   average: 'Mean score over every puzzle logged. Losses count where the game gives a number (e.g. X/6 counts as 7).',
   wins: 'Puzzles solved out of puzzles logged.',
   streak: 'Current run of solved puzzles in a row. Not broken yet if you haven\u2019t played the newest one.',

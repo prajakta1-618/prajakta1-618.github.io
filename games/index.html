@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Daily scorecard · Sign in</title>
+  <title>Internet games score card · Sign in</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,8 +12,8 @@
 </head>
 <body class="auth-page">
   <main class="auth">
-    <h1 class="masthead">Daily scorecard</h1>
-    <p class="lede">Play the daily puzzles, paste your results, see who's ahead.</p>
+    <h1 class="masthead">Internet games score card</h1>
+    <p class="lede">Keeping tally of internet daily game scores for prajakta's friends.</p>
 
     <div class="tabs" role="tablist">
       <button role="tab" data-mode="signin" aria-selected="true">Sign in</button>
@@ -22,16 +22,19 @@
 
     <form id="form" novalidate>
       <label data-for="signup join">Display name
-        <input name="displayName" autocomplete="nickname" maxlength="24" placeholder="Shown on the leaderboard">
+        <input name="displayName" autocomplete="nickname" maxlength="24" placeholder="this is shown publicly on the leaderboard">
       </label>
-      <label data-for="signin signup reset">Email
+      <label data-for="signup">Email
+        <input name="email" type="email" autocomplete="email" placeholder="preferably give a burner email">
+      </label>
+      <label data-for="signin reset">Email
         <input name="email" type="email" autocomplete="email">
       </label>
       <label data-for="signin signup">Password
         <input name="password" type="password" autocomplete="current-password" minlength="6">
       </label>
       <label data-for="signup join">Invite code
-        <input name="invite" autocomplete="off" placeholder="Ask in the group chat">
+        <input name="invite" autocomplete="off" placeholder="ask prajakta">
       </label>
       <button type="submit" class="primary" id="submit">Sign in</button>
       <p id="msg" class="msg" role="status" aria-live="polite"></p>

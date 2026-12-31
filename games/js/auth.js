@@ -23,6 +23,7 @@ function setMode(m) {
   tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.mode === m)));
   document.querySelector('.tabs').hidden = m === 'join';
   f.password.autocomplete = m === 'signup' ? 'new-password' : 'current-password';
+  f.email.placeholder = m === 'signup' ? 'preferably a burner email (that you can still check)' : '';
   submit.textContent = LABELS[m];
   say('');
 }
@@ -53,7 +54,7 @@ async function join(user, name, invite) {
 form.addEventListener('submit', async (ev) => {
   ev.preventDefault();
   const name = f.displayName.value.trim();
-  const email = f.email.value.trim();
+  const email = f.email.value.replace(/[\s\u200B-\u200D\uFEFF]/g, '');
   const password = f.password.value;
   const invite = f.invite.value.trim();
 

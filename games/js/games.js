@@ -73,6 +73,22 @@ export const GROUPS = ['Word', 'Number', 'Geography', 'Trivia', 'Mystery'];
 export const GAMES = [
   // ---------- Word ----------
   {
+    id: 'wordle', name: 'Wordle', group: 'Word',
+    url: 'https://www.nytimes.com/games/wordle/index.html',
+    unit: 'guesses', better: 'low',
+    example: 'Wordle 2,020 4/6',
+    // First line is "Wordle <puzzle number> <guesses>/6". The number can contain commas.
+    // A loss (X/6) counts as 7. A trailing * (hard mode) is ignored.
+    parse(text) {
+      const m = text.match(/\bWordle\s+([\d,]+)\s+([1-6X])\s*\/\s*6/i);
+      if (!m) return null;
+      const n = Number(m[1].replace(/,/g, ''));
+      const lost = m[2].toUpperCase() === 'X';
+      return { ord: n, label: `#${n}`, value: lost ? 7 : Number(m[2]), win: !lost };
+    },
+    fmt: guesses(6),
+  },
+  {
     id: 'quordle', name: 'Quordle', group: 'Word',
     url: 'https://www.merriam-webster.com/games/quordle/',
     unit: 'total guesses', better: 'low',

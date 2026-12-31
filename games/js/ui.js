@@ -21,7 +21,7 @@ export function el(tag, attrs = {}, ...children) {
 export function nav(active, name) {
   const link = (href, label) => el('a', { href, 'aria-current': active === href ? 'page' : null }, label);
   return el('nav', { class: 'topbar' },
-    el('a', { class: 'brand', href: 'dashboard.html' }, 'Daily scorecard'),
+    el('a', { class: 'brand', href: 'dashboard.html' }, 'Daily tally'),
     el('div', { class: 'links' },
       link('dashboard.html', 'My games'),
       link('leaderboard.html', 'Leaderboard'),
